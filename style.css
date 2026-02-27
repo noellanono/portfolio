@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #127087;
+    color: #121111;
+  }
+  
+  header {
+    padding-left: 120px; /* Ajoutez un espace pour éviter que le texte chevauche le logo */
+    background: #070707;
+    color: #fff;
+    text-align: center;
+    padding: 0rem;
+    position: relative;
+    padding-top: 120px; /* Ajoutez un espace pour éviter que le contenu chevauche le logo */
+  }
+  
+  nav {
+    padding: 0.5rem; /* Réduit l'espace interne de la nav bar */
+    font-size: 0.9rem; /* Diminue la taille du texte */
+  }
+
+  nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: right;
+    gap: 0.5rem; /* Réduit l'espacement entre les liens */
+  }
+  
+  nav a {
+    color: #ec670e;
+    text-decoration: none;
+    padding: 0.3rem 0.5rem; /* Réduit l'espace autour des liens */
+  }
+  
+  .products {
+    padding: 2rem;
+    text-align: center;
+  }
+  
+  .product-list {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+  
+  .product {
+    background: #dfbbbb;
+    border: 1px solid #0c021c;
+    padding: 1rem;
+    width: 200px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  
+  .product img {
+    max-width: 100%;
+    border-radius: 5px;
+  }
+  
+  .price {
+    font-weight: bold;
+    color: #ec4d09;
+  }
+  
+  button {
+    background: #0077cc;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    margin-top: 0.5rem;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  button:hover {
+    background: #005fa3;
+  }
+  
+  .cart {
+    background: #8a8888;
+    padding: 2rem;
+    margin: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  footer {
+    position: relative;
+    text-align: center;
+    padding: 20px;
+    background-color: #f1f1f1;
+  }
+
+  .footer-logo {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    width: 300px; /* Ajustez la taille du logo */
+  }
+
+  .logo {
+    position: absolute;
+    top: 1px; /* Distance depuis le haut */
+    left: 1px; /* Distance depuis la gauche */
+    width: 10px; /* Ajustez la taille du logo */
+  }
